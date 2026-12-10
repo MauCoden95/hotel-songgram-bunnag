@@ -106,6 +106,59 @@ export function LanguageFlag({
     );
   }
 
+  if (code === "ZH") {
+    return (
+      <svg
+        viewBox="0 0 24 16"
+        className={`${className} shrink-0 rounded-[2px] ring-1 ring-black/10`}
+        aria-hidden="true"
+      >
+        <rect width="24" height="16" fill="#DE2910" />
+        <polygon
+          points="4.2,2.1 4.75,3.8 6.5,3.8 5.1,4.85 5.65,6.55 4.2,5.5 2.75,6.55 3.3,4.85 1.9,3.8 3.65,3.8"
+          fill="#FFDE00"
+        />
+        <circle cx="8" cy="2.2" r="0.6" fill="#FFDE00" />
+        <circle cx="9.2" cy="3.6" r="0.6" fill="#FFDE00" />
+        <circle cx="9.2" cy="5.4" r="0.6" fill="#FFDE00" />
+        <circle cx="8" cy="6.8" r="0.6" fill="#FFDE00" />
+      </svg>
+    );
+  }
+
+  if (code === "KO") {
+    return (
+      <svg
+        viewBox="0 0 24 16"
+        className={`${className} shrink-0 rounded-[2px] ring-1 ring-black/10`}
+        aria-hidden="true"
+      >
+        <rect width="24" height="16" fill="#FFFFFF" />
+        <g stroke="#111827" strokeWidth="0.9" strokeLinecap="butt">
+          <path d="M4.2 4.3 6.2 2.3M4.9 5 6.9 3M5.6 5.7 7.6 3.7" />
+          <path d="M16.4 3.7 18.4 5.7M17.1 3 19.1 5M17.8 2.3 19.8 4.3" />
+          <path d="M4.2 11.7 6.2 13.7M4.9 11 6.9 13M5.6 10.3 7.6 12.3" />
+          <path d="M16.4 12.3 18.4 10.3M17.1 13 19.1 11M17.8 13.7 19.8 11.7" />
+        </g>
+        <circle cx="12" cy="8" r="3.6" fill="#CD2E3A" />
+        <path d="M8.4 8a3.6 3.6 0 0 0 7.2 0 1.8 1.8 0 0 1-3.6 0 1.8 1.8 0 0 0-3.6 0Z" fill="#0047A0" />
+      </svg>
+    );
+  }
+
+  if (code === "JA") {
+    return (
+      <svg
+        viewBox="0 0 24 16"
+        className={`${className} shrink-0 rounded-[2px] ring-1 ring-black/10`}
+        aria-hidden="true"
+      >
+        <rect width="24" height="16" fill="#FFFFFF" />
+        <circle cx="12" cy="8" r="4.2" fill="#BC002D" />
+      </svg>
+    );
+  }
+
   return (
     <svg
       viewBox="0 0 60 40"

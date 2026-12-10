@@ -3,7 +3,7 @@ export type NavItem = {
   href: string;
 };
 
-export type LanguageCode = "EN" | "TH" | "ES";
+export type LanguageCode = "EN" | "TH" | "ES" | "ZH" | "KO" | "JA";
 
 export type LanguageOption = {
   code: LanguageCode;
@@ -23,4 +23,7 @@ export const HEADER_LANGUAGES: readonly LanguageOption[] = [
   { code: "EN", label: "English" },
   { code: "TH", label: "ไทย" },
   { code: "ES", label: "Español" },
+  { code: "ZH", label: "中文" },
+  { code: "KO", label: "한국어" },
+  { code: "JA", label: "日本語" },
 ];

@@ -58,7 +58,7 @@ export function LanguageSelector() {
         <ul
           role="listbox"
           aria-label="Language options"
-          className="absolute right-0 mt-2 w-36 rounded-lg border border-slate-200 bg-white py-1 shadow-lg ring-1 ring-black/5"
+          className="absolute right-0 mt-2 w-40 rounded-lg border border-slate-200 bg-white py-1 shadow-lg ring-1 ring-black/5"
         >
           {HEADER_LANGUAGES.map((lang) => {
             const isSelected = lang.code === selectedCode;
